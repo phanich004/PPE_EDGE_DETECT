@@ -1,0 +1,21 @@
+# Ultralytics training hyperparameters
+# Override defaults for edge-portfolio fine-tuning on Apple Silicon
+
+model: yolov8n.pt       # nano — smallest, fastest
+data: configs/data.yaml
+epochs: 50
+imgsz: 640
+batch: 16               # safe for M-series unified memory at 640px
+device: mps             # Apple Silicon GPU
+workers: 4
+patience: 15            # early stop if no improvement for 15 epochs
+optimizer: AdamW
+lr0: 0.001
+lrf: 0.01
+mosaic: 1.0
+flipud: 0.0
+fliplr: 0.5
+project: runs/train
+name: ppe_yolov8n
+save_period: -1         # only save best + last
+exist_ok: true

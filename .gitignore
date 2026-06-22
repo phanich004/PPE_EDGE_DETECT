@@ -7,9 +7,9 @@ dist/
 *.egg-info/
 
 # Data & models (large binaries — add via Git LFS if you want to track)
-data/
-models/
-runs/
+/data/
+/models/
+/runs/
 *.pt
 *.onnx
 
