@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+dist/
+*.egg-info/
+
+# Data & models (large binaries — add via Git LFS if you want to track)
+data/
+models/
+runs/
+*.pt
+*.onnx
+
+# Benchmarks raw JSON (keep .md reports, ignore raw data)
+benchmarks/*.json
+
+# Roboflow API key
+.env
+*.env
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
